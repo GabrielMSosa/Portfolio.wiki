@@ -11,6 +11,7 @@ Al igual que en el back-end nuestro proyecto lo dividimos en las siguientes part
 * Educación: Datos académicos.
 * Experiencias: Datos de la experiencia personal.
 * Skills: Habilidades que también esta subdividido en Idioma y Lenguajes de programación.
+
 Además de estos que están muy vinculado a los datos que están en en back-end, también tenemos otras partes:
 * Bara de navegación superior.
 * Login.
