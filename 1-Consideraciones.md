@@ -23,4 +23,16 @@ En el UML de abajo se muestra como estan vinculados nuestros componentes en la s
 ![UMLEDUCACION - Página 1](https://user-images.githubusercontent.com/86896491/168139777-8b1a2f7e-370a-4861-98d1-2f6289ea701b.png)
 
 Para sintetizar en los sectores mencionados vamos a tener un componente que se va a encargar de instanciar el servicio para obtener los datos del back-end a traves de las APIs creadas. En este caso el componente **Educacion** que a su ves este componente se comunicara con un componente que mostrara el template de un item de la Educacion; y esto lo hara la veces que sea necesario para poder mostrar toda la información recibida. Su componente es para el caso del sector de la educación es **ItemEdu**. 
-También por otro lado tendremos un componente que se encargara de presentar el formulario para cargar un item, que para este caso el componente se llamara **AddEdu** que se encargara de hacer un item nuevo o para editar un item existente.
+
+También por otro lado tendremos un componente que se encargara de presentar el formulario para cargar un  item nuevo o para editar un item existente, para este caso el componente se llamara **AddEdu**.
+
+
+En la tabla de abajo especificamos los nombres de los componentes segun su funcionamiento.
+
+|  Componente	|  Componente principal	| Componente template 	| componente formulario 	|
+|---	|---	|---	|---	|
+|  	Educacion|Educacion  	|  ItemEdu	|  AddEdu	|
+|  Experiencia	|  Experiencia	|ItemExp  	|NewExp  	|
+|  Usuario	|Acercade y Header  	|  btn-lapiz	| btn-edit-lapi 	|
+|  Skills	|Skills1  	|idioma y Skills1(lenguaje de programacaion, el template se encuentra en Skills1)  	| Add-Lang y Add-Prog 	
+
