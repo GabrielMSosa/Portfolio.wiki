@@ -14,3 +14,16 @@ Si no podemos acceder luego de los 3 a 5 min presionamos nuevamente, y nos va a 
 lo que esta marcado con el numero 1 es el primer login y posiblemente nos tire el error que se muestre en la figura. Luego de presionar la segunda vez la consola nos mostrar el token y accedera al portfolio, que vendria ser el numero 2.
 
 
+### Creando y editando un item
+Trataremos para el caso de la Educacion como se procede para editar, borrar y crear nuevo item.
+En la figura de abajo se ven las siguiente opciones:
+1. Crear nuevo item.
+2. Editar item.
+3. Borrar item. 
+
+<img width="920" alt="image" src="https://user-images.githubusercontent.com/86896491/168148805-db7ba5e4-2e71-4562-a262-5ab7d2da57f2.png">
+
+
+
+
+
