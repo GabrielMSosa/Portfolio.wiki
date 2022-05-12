@@ -6,7 +6,7 @@ Se mencionan en este apartado algunas consideraciones de diseño:
 
 2. Se intentó utilizar todas las herramientas con respecto al framework Angular es decir, se utilizó data binding, formularios reactivos, routing, servicios y se utilizaron interceptor y Guard para la autentificación del front-end. Estas cuestiones te verán en ítems posteriores. 
 
-3. Si bien se implemento un formulario de contacto, este forumulario es solamente un template sin funcionamiento al momento de la fecha. 
+3. Si bien se implemento un formulario de _Contactame al final de la pagina_, este forumulario es solamente un template sin funcionamiento al momento de la fecha. 
 
 ### Metodología de diseño
 Al igual que en el back-end nuestro proyecto lo dividimos en las siguientes partes:
