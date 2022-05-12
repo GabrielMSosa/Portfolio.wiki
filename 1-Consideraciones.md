@@ -3,7 +3,10 @@ _En este capitulo explicaremos cuestiones de diseño, alcance del proyecto entre
 ## Consideraciones
 Se mencionan en este apartado algunas consideraciones de diseño:
 1. El portfolio es **único**, con esto nos referimos a que el portfolio esta diseñado a que se puede implementar uno por vez, es decir no fue planteado que haya múltiple usuario y que cada usuario con su login pueda traer toda la información que haya cargado. Si no que es un portfolio que puede ser accedido por múltiples usuarios y editado también por múltiple usuarios pero nuestra base de datos almacena información de un único usuario. Con esto nos referimos también al alcance del proyecto.
-2.Se intentó utilizar todas las herramientas con respecto al framework Angular es decir, se utilizó data binding, formularios reactivos, routing, servicios y se utilizaron interceptor y Guard para la autentificación del front-end. Estas cuestiones te verán en ítems posteriores.  
+
+2. Se intentó utilizar todas las herramientas con respecto al framework Angular es decir, se utilizó data binding, formularios reactivos, routing, servicios y se utilizaron interceptor y Guard para la autentificación del front-end. Estas cuestiones te verán en ítems posteriores. 
+
+3. Si bien se implemento un formulario de contacto, este forumulario es solamente un template sin funcionamiento al momento de la fecha. 
 
 ### Metodología de diseño
 Al igual que en el back-end nuestro proyecto lo dividimos en las siguientes partes:
