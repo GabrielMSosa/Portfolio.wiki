@@ -33,10 +33,10 @@ Para la carga del formulario, se tiene que tener las consideraciones:
 <img width="959" alt="image" src="https://user-images.githubusercontent.com/86896491/168444148-cd8034b4-14f9-4321-9b32-191708288580.png">
 
 
-
+De la imagen anterior vamos a los tren puntitos y luego compartir, esto seria una forma de compartir hay varias otras formas.
 <img width="483" alt="image" src="https://user-images.githubusercontent.com/86896491/168444173-88941feb-e37d-4f89-9199-6d50f5426c8c.png">
 
-
+2. En la opcion de Skilles en la parte lenguajes de programacion tenemos una opcion que es para cargar el porcentaje de conocimientos que consideras que tenes, para este caso debemos agregar por ej 10% o 70% el formato es digito y el simbolo porcentaje uno alado del otro sin espacio. 
 
 
 
