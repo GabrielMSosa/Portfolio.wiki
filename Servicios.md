@@ -10,3 +10,19 @@ Dichas acciones en nuestra aplicacion estan relacionadas de la siguiente manera 
 2. Mostrar todos los item lo hace realizando una peticion http GET.
 3. El boton del lapiz hace una accion de edicion de lo que existe es decir usamos una peticion http PUT.
 4. El boton de eliminar hace una peticion http de DELETE. 
+
+En las estructuras de nuestros metodos utilzamos variables Observable esto nos permite realizar acciones asincronicas, es decir realiza un cambio cuando detecta un cambio en la aplicacion. A continuacion mostramos una estructura de una guncion para traer informacion GET y otra para agregar POST.
+
+```
+getServiceEdus():Observable<EDU[]>{
+console.log("entramos en el servcio getExps");
+return this.http.get<EDU[]>(this.APIuriget)
+}
+```
+
+```
+serviAddEdu(ENTRADA:EDU):Observable<EDU>{
+return this.http.post<EDU>(this.APIuripost,ENTRADA,httpOptions);
+}
+```
+
