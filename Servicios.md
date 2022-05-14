@@ -11,7 +11,7 @@ Dichas acciones en nuestra aplicacion estan relacionadas de la siguiente manera 
 3. El boton del lapiz hace una accion de edicion de lo que existe es decir usamos una peticion http PUT.
 4. El boton de eliminar hace una peticion http de DELETE. 
 
-En las estructuras de nuestros metodos utilzamos variables Observable esto nos permite realizar acciones asincronicas, es decir realiza un cambio cuando detecta un cambio en la aplicacion. A continuacion mostramos una estructura de una guncion para traer informacion GET y otra para agregar POST.
+En las estructuras de nuestros metodos utilzamos variables Observable esto nos permite realizar acciones asincronicas, es decir realiza un cambio cuando detecta un cambio en la aplicacion. A continuacion mostramos una estructura de una funcion para traer informacion GET y otra para agregar POST.
 
 ```
 getServiceEdus():Observable<EDU[]>{
