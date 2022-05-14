@@ -25,5 +25,20 @@ En la figura de abajo se ven las siguiente opciones:
 
 
 
+## Creando o editando un item
+Para la carga del formulario, se tiene que tener las consideraciones:
+1. Para cargar las imagenes debemos compartir nuestro link del drive de dicha imagen con acceso publico. Se muestra con las siguientes imagenes.
 
+
+<img width="959" alt="image" src="https://user-images.githubusercontent.com/86896491/168444148-cd8034b4-14f9-4321-9b32-191708288580.png">
+
+
+
+<img width="483" alt="image" src="https://user-images.githubusercontent.com/86896491/168444173-88941feb-e37d-4f89-9199-6d50f5426c8c.png">
+
+
+
+
+
+ 
 
