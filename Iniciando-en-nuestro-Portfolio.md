@@ -9,6 +9,7 @@ Así lo veremos la primera vez que accedemos al login:
 Si no podemos acceder luego de los 3 a 5 min presionamos nuevamente, y nos va a figurar como se muestra en la figura de abajo
 
 
+
 <img width="958" alt="image" src="https://user-images.githubusercontent.com/86896491/168148020-d8f423ba-4ae2-42d7-aa79-9d9f7f63e46c.png">
 
 lo que esta marcado con el numero 1 es el primer login y posiblemente nos tire el error que se muestre en la figura. Luego de presionar la segunda vez la consola nos mostrar el token y accedera al portfolio, que vendria ser el numero 2.
